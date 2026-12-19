@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="444" viewBox="0 0 960 444" role="img" aria-labelledby="title desc">
+  <title id="title">Software Factory</title>
+  <desc id="desc">T3 Code routes work by role. The Mac can wake the InstaBox Linux VM, which the iPhone accesses via T3 Connect. Local models run on the Mac without outbound network access.</desc>
+  <rect width="960" height="444" fill="#fafaf7"/>
+  <text x="480" y="53" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="36" font-weight="750" letter-spacing="-1" fill="#13161d">T3 Code</text>
+  <text x="480" y="90" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" font-weight="550" letter-spacing="0" fill="#2044ed">Multi-model routing by role</text>
+  <g fill="none" stroke="#2044ed" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M252 177H398m-14-12 14 12-14 12M726 177H562m14-12-14 12 14 12"/>
+    <path fill="#e7edff" d="M119 204v-68q0-7 7-7h88q7 0 7 7v68m-116 0h130l-7 9H112Z"/>
+    <path d="m151 155-12 11 12 11m36-22 12 11-12 11m-13-30-10 38"/>
+    <rect x="424" y="134" width="112" height="35" rx="8" fill="#e7edff"/>
+    <rect x="424" y="181" width="112" height="35" rx="8" fill="#e7edff"/>
+    <path d="M441 151h28m-28 47h28"/>
+    <rect x="760" y="120" width="60" height="104" rx="12" fill="#e7edff"/>
+    <path d="M782 131h16m-19 81h22"/>
+  </g>
+  <g fill="#ff773e"><circle cx="517" cy="151.5" r="5"/><circle cx="517" cy="198.5" r="5"/><circle cx="790" cy="172" r="10"/></g>
+  <text x="324" y="159" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="23" font-weight="550" letter-spacing="0" fill="#2044ed">Wake</text>
+  <text x="645" y="159" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="23" font-weight="550" letter-spacing="0" fill="#2044ed">Connect</text>
+  <text x="170" y="265" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="33" font-weight="720" letter-spacing="-0.85" fill="#13161d">Apple M5 Mac</text>
+  <text x="170" y="303" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="450" letter-spacing="0" fill="#13161d">24 GB RAM</text>
+  <text x="480" y="265" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="33" font-weight="720" letter-spacing="-0.85" fill="#13161d">InstaBox</text>
+  <text x="480" y="303" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="450" letter-spacing="0" fill="#13161d">Linux VM</text>
+  <text x="790" y="265" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="33" font-weight="720" letter-spacing="-0.85" fill="#13161d">iPhone</text>
+  <text x="790" y="303" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="450" letter-spacing="0" fill="#13161d">T3 Connect</text>
+  <rect x="25" y="343" width="910" height="79" rx="14" fill="#e7edff" stroke="#2044ed" stroke-width="2" stroke-dasharray="7 6"/>
+  <path d="M170 314v29" stroke="#2044ed" stroke-width="3"/>
+  <g stroke="#2044ed" fill="none" stroke-width="3.5"><rect x="50" y="377" width="31" height="24" rx="5"/><path d="M56 377v-6a9.5 9.5 0 0 1 19 0v6"/></g>
+  <text x="104" y="392" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="27" font-weight="600" letter-spacing="0" fill="#13161d">qwen4 + mflux</text>
+  <text x="370" y="392" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="27" font-weight="650" letter-spacing="0" fill="#2044ed">sandbox-exec</text>
+  <text x="900" y="392" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" font-weight="550" letter-spacing="0" fill="#13161d">No outbound network</text>
+</svg>
