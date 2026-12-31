@@ -17,6 +17,10 @@ I’m a final-year **Data & AI** engineering student at **ESILV** in the Paris r
 
 Every day, my pipeline runs 19 dbt checks before publishing tomorrow’s hourly forecast. On an eight-week holdout, the model’s **mean absolute percentage error was 1.87%**, compared with **1.45%** for RTE and **3.50%** for a baseline that repeats the previous week’s demand.
 
+**[Sluice](https://github.com/Oradixx/sluice)** · [Simulate a task](https://oradixx.github.io/sluice/)
+
+I built Sluice to plan how a coding agent assigns work across AI subscriptions, APIs and local models. You can trace a task, see who reviews it and simulate what happens when a quota runs out. The simulation runs in your browser without calling any models.
+
 **[My Software Factory](https://github.com/Oradixx/my-software-factory)** · [How it fits together](#software-factory)
 
 I document how I route coding tasks, review changes and test local models. On my 24 GB Mac, `qwen4` generated **69 tokens per second** and passed **30 of 32** held-out runs across 16 tasks.
@@ -52,10 +56,10 @@ Sort records by hand, automate the checks, then keep a live pipeline running. On
 </picture>
 
 - **Routing** · T3 Code selects models by task, from research and implementation to testing and review.
-- **Review** · A second model family reviews every change before publication. The same rule applies to edits over 50 lines unless they’re mechanical and covered by tests.
+- **Review** · I use a second model family for critical changes involving security, risk of data loss, backups, concurrency or public releases. I can also request a review for any other change.
 - **Local work** · I run `qwen4` for text and `mflux` for images on the Mac under `sandbox-exec` with no outbound network access.
 
-[Read the routing rules, benchmarks and lessons learned](https://github.com/Oradixx/my-software-factory)
+[Read the benchmarks and lessons learned](https://github.com/Oradixx/my-software-factory)
 
 ## Experience & Background
 
