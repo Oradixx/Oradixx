@@ -15,7 +15,7 @@ I’m a final-year **Data & AI** engineering student at **ESILV** in the Paris r
 
 **[France Grid Forecast](https://github.com/Oradixx/france-grid-forecast)** · [Live forecasts](https://oradixx.github.io/france-grid-forecast/)
 
-Every day, my pipeline runs 19 dbt checks before publishing tomorrow’s hourly forecast. On an eight-week holdout, the model’s **mean absolute percentage error was 1.87%**, compared with **1.45%** for RTE and **3.50%** for a baseline that repeats the previous week’s demand.
+Every day, my pipeline runs 19 dbt checks before publishing tomorrow’s hourly forecast. Over 90 days of live forecasts (September 27 to December 30, 2026), the model’s **mean absolute percentage error was 2.28%**, compared with **1.64%** for RTE and **6.70%** for a baseline that repeats the previous week’s demand.
 
 **[Sluice](https://github.com/Oradixx/sluice)** · [Simulate a task](https://oradixx.github.io/sluice/)
 
